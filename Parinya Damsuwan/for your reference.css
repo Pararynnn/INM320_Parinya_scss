@@ -16,6 +16,7 @@ p {
 }
 a {
     font-weight: 400;
+    text-decoration: none;
     color: #111111;
     transition: .20s;
 }
